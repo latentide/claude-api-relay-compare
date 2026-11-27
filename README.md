@@ -1,0 +1,97 @@
+# Claude API 中转站横评（claude-opus-5-5）
+
+> **本表由微澜维护，利益相关。** 微澜（Latentide）是表中的一家。数据来自各家公开页面或无需登录的公开接口，如有错误请提 Issue，核实后 48 小时内更正。价格随时变动，以各家官网为准。
+
+- 最后核对：**2026-11-27**（每周五更新）
+- 网页版：[中文](https://latentide.com/compare/claude-api-relay) · [English](https://latentide.com/en/compare/claude-api-relay)
+- 机器可读数据：[`data/claude-opus-5-5.json`](data/claude-opus-5-5.json)；历次改动见提交记录
+
+[English summary below](#english)
+
+## 口径
+
+- 模型 `claude-opus-5-5`。官方价：输入 $4、输出 $20、缓存读 $0.2、缓存写 5 分钟 $5、1 小时 $8（[来源](https://platform.claude.com/docs/en/about-claude/pricing)），单位 USD / 1M tokens。
+- **加权价** = (输入 × 30% + 输出 × 70%) × 人民币汇率 × (1 + 公开写明的充值手续费)。30/70 与[灵眸 README](https://github.com/LMU-AI/claude-api-relay-review) 的口径一致，方便对照。
+- **人民币汇率**：对方公开了充值价就用它，并注明依据；没公开就按统一参考价 ¥7.3/$。微澜的充值汇率登录后才可见，同样按 ¥7.3/$ 计算。
+- **排序**：按「最便宜分组」的加权价从低到高；价格未公开的放在最后。第三方检测数据不参与排序。
+- 价格查不到就写「未公开」，不估算。
+
+## 价格
+
+| # | 平台 | 最便宜分组 | 输入 / 输出（$/M） | 汇率 ¥/$（依据） | 加权 ¥/M | 默认分组加权 ¥/M | 核对日期 |
+|---|---|---|---|---|---|---|---|
+| 1 | [PackyAPI](https://www.packyapi.com) | cc-sale | $3.2 / $16 | 1（对方公开接口配置）¹ | 12.16 | 38.00（cc） | 2026-11-27 |
+| 2 | 微澜 Latentide（本站） | 唯一分组 | $0.6 / $3 | 7.3（统一参考价）² | 16.64 | 同左 | 2026-11-27 |
+| 3 | [MartLLM](https://martllm.com) | 核对时最低卖家 | $0.6 / $2.9999 | 7.3（统一参考价，含充值手续费 5.5%） | 17.56 | 同左 | 2026-11-27 |
+| 4 | [灵眸AI](https://api.lmuai.ai) | AWS 渠道 ×1.2 | $4.8 / $24 | 1（对方 README 自述） | 18.24 | 36.48（Claude Max 渠道 ×2.4） | 2026-11-27 |
+| 5 | [laozhang.ai](https://api.laozhang.ai) | claude_code_saver | $2 / $10 | 7（对方公开接口配置） | 53.20 | 106.40（default） | 2026-11-27 |
+| 6 | [apiyi](https://api.apiyi.com) | ClaudeCodeReverse | $2 / $10 | 7（对方公开接口配置） | 53.20 | 106.40（default） | 2026-11-27 |
+| 7 | [UplinkSwitch](https://uplinkswitch.ai) | 唯一价格 | $2.716 / $9.7 | 7.3（统一参考价） | 55.52 | 同左 | 2026-11-27 |
+| 8 | [AiHubMix](https://aihubmix.com) | 唯一价格 | $4 / $20 | 7.3（统一参考价） | 110.96 | 同左 | 2026-11-27 |
+| 9 | [DMXAPI（企业站价格）](https://ssvip.dmxapi.com) | ssvip 企业站 | $4 / $20 | 7.3（对方公开接口配置） | 110.96 | 同左 | 2026-11-27 |
+| 10 | [OpenRouter](https://openrouter.ai) | 唯一价格 | $4 / $20 | 7.3（统一参考价，含充值手续费 5.5%） | 117.06 | 同左 | 2026-11-27 |
+| — | [poloapi](https://poloapi.com) | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-11-27 |
+| — | [302.AI](https://302.ai) | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-11-27 |
+| — | [AICodeWith](https://api.aicodewith.com) | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-11-27 |
+
+¹ 同一接口另有显示字段为 7，以对方充值页实际为准。
+² 支付宝按当日市场汇率 +2% 结算，不用于排序。
+
+缓存读写单价见 JSON 的 `cheapest.cache_*` 字段。
+
+## 第三方检测（Veridrop）
+
+数据来自 [veridrop.app](https://veridrop.app) 的公开排行页，按页面显示如实抄录；样本少的数字仅供参考。不参与排序。
+
+| 平台 | Veridrop 中位分 | 检测次数 | Claude 签名通过率（次数） | 检测页 |
+|---|---|---|---|---|
+| PackyAPI | 82 | 171 | 44.1%（102） | [查看](https://veridrop.app/leaderboard/www.packyapi.com) |
+| 微澜 Latentide（本站） | 99 | 16 | 100%（11） | [查看](https://veridrop.app/leaderboard/latentide.com) |
+| MartLLM | 无页面 | — | — | — |
+| 灵眸AI | 91 | 125 | 95.5%（89） | [查看](https://veridrop.app/leaderboard/api.lmuai.ai) |
+| laozhang.ai | 93 | 10 | 100%（2） | [查看](https://veridrop.app/leaderboard/api.laozhang.ai) |
+| apiyi | 96 | 24 | 75%（8） | [查看](https://veridrop.app/leaderboard/api.apiyi.com) |
+| UplinkSwitch | 无页面 | — | — | — |
+| AiHubMix | 99 | 58 | 94.1%（34） | [查看](https://veridrop.app/leaderboard/aihubmix.com) |
+| DMXAPI（企业站价格） | 99 | 7 | 100%（2） | [查看](https://veridrop.app/leaderboard/ssvip.dmxapi.com) |
+| OpenRouter | 85 | 14 | 80%（5） | [查看](https://veridrop.app/leaderboard/openrouter.ai) |
+| poloapi | 无页面 | — | — | — |
+| 302.AI | 98 | 10 | 100%（7） | [查看](https://veridrop.app/leaderboard/api.302.ai) |
+| AICodeWith | 79 | 13 | 11.1%（9） | [查看](https://veridrop.app/leaderboard/api.aicodewith.com) |
+
+## 各家说明与来源
+
+- **微澜 Latentide**：本站充值汇率登录后才可见，按统一参考价 ¥7.3/$ 计算；支付宝按当日市场汇率 +2% 结算，不用于排序。来源：latentide.com/api/public/catalog · latentide.com/models/claude-opus-5-5
+- **PackyAPI**：同一接口另有显示字段为 7，以对方充值页实际为准。来源：www.packyapi.com/api/pricing · www.packyapi.com/api/status
+- **MartLLM**（`anthropic/claude-opus-5.5`）：多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。来源：martllm.com/models/anthropic/claude-opus-5.5 · martllm.com/llm-api-pricing
+- **灵眸AI**：按量分组价需登录后查看；表中取对方 GitHub README（2026-11-02）自述的人民币价。来源：github.com/LMU-AI/claude-api-relay-review · api.lmuai.ai/pricing
+- **laozhang.ai**：来源：api.laozhang.ai/api/pricing · api.laozhang.ai/api/status · docs.laozhang.ai/en/models
+- **apiyi**：来源：api.apiyi.com/api/pricing · api.apiyi.com/api/status
+- **UplinkSwitch**：来源：uplinkswitch.ai/models/claude-opus-5-5 · uplinkswitch.ai/pricing
+- **AiHubMix**：来源：aihubmix.com/api/v1/models · aihubmix.com/call/mdl_info
+- **DMXAPI**：主站 dmxapi.cn、dmxapi.com 的价格未公开，表中是企业站价格。来源：ssvip.dmxapi.com/api/pricing · ssvip.dmxapi.com/api/status
+- **OpenRouter**（`anthropic/claude-opus-5.5`）：刷卡充值手续费 5.5%（最低 $0.80），表中只计入 5.5%。来源：openrouter.ai/api/v1/models · openrouter.ai/docs/faq
+- **poloapi**：模型页只写「扫码咨询分组折扣」，价格未公开。来源：poloapi.com/models
+- **302.AI**：价格页需要浏览器脚本渲染，价格接口需要 Key，未取得公开价格。来源：302.ai/pricing/
+- **AICodeWith**：价格接口需要 Key，未取得公开价格。来源：api.aicodewith.com/api/pricing
+
+## 更正与收录
+
+- 数字有误、价格已变、想补充公开价格来源：请提 Issue 并附公开链接，核实后 48 小时内更正。
+- 想被收录：在 Issue 里给出公开价格页（无需登录可见）即可。
+- 本表不收任何平台的费用，不放邀请码。
+
+---
+
+## English
+
+> **Maintained by Latentide, which is one of the providers listed.** Data comes from each provider's public pages or public endpoints that need no sign-in. Found an error? Open an issue; verified corrections ship within 48 hours. Prices change at any time; each provider's own site is authoritative.
+
+- Last checked **2026-11-27**, updated weekly on Fridays. Web version: <https://latentide.com/en/compare/claude-api-relay>
+- Model `claude-opus-5-5`. Weighted price = (30% × input + 70% × output) × CNY per USD × (1 + published top-up fee). A provider's published top-up rate is used when there is one (basis noted), otherwise the ¥7.3/$ reference; Latentide also uses ¥7.3/$.
+- Ranked ascending by the weighted price of the cheapest public group; providers without public prices are listed last. Missing prices are marked "not public" and never estimated. Veridrop figures are copied from public leaderboard pages and do not affect ranking.
+- Full data with sources, check dates and notes: [`data/claude-opus-5-5.json`](data/claude-opus-5-5.json).
+
+---
+
+数据与文字以 [CC BY 4.0](LICENSE) 授权，转载请注明出处并附本仓库链接。 / Data and text are licensed under [CC BY 4.0](LICENSE); please credit this repository when reusing.

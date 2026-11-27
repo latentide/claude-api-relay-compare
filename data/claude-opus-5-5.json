@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "checked": "2026-11-27",
+  "model": "claude-opus-5-5",
+  "maintainer": "Latentide（微澜）",
+  "conflict_of_interest": "This table is maintained by Latentide, which is one of the providers listed.",
+  "official": {
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "cache_write_5m": 5,
+    "cache_write_1h": 8,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "method": {
+    "unit": "USD per 1M tokens",
+    "weights": {
+      "input": 0.3,
+      "output": 0.7
+    },
+    "reference_cny_per_usd": 7.3,
+    "weighted_cny_formula": "(0.3 × input + 0.7 × output) × CNY-per-USD × (1 + published top-up fee)",
+    "ranking": "Ascending by weighted CNY of the cheapest public group; providers without public prices are listed last. Veridrop data does not affect ranking."
+  },
+  "providers": [
+    {
+      "rank": 1,
+      "id": "packyapi",
+      "name": {
+        "zh": "PackyAPI",
+        "en": "PackyAPI"
+      },
+      "site": "https://www.packyapi.com",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "cc-sale",
+          "en": "cc-sale"
+        },
+        "input": 3.2,
+        "output": 16,
+        "cache_read": 0.16,
+        "cache_write_5m": 4,
+        "cache_write_1h": null
+      },
+      "default": {
+        "group": {
+          "zh": "cc",
+          "en": "cc"
+        },
+        "input": 10,
+        "output": 50
+      },
+      "billing": "usd_credit",
+      "rate": {
+        "cny_per_usd": 1,
+        "basis": "public_api_config",
+        "source": "https://www.packyapi.com/api/status"
+      },
+      "topup_fee": 0,
+      "note": {
+        "zh": "同一接口另有显示字段为 7，以对方充值页实际为准。",
+        "en": "The same endpoint also has display fields set to 7; the provider’s top-up page is authoritative."
+      },
+      "price_sources": [
+        "https://www.packyapi.com/api/pricing",
+        "https://www.packyapi.com/api/status"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/www.packyapi.com",
+        "median": 82,
+        "tests": 171,
+        "signature_pass_rate": 44.1,
+        "signature_tests": 102
+      },
+      "weighted_cny": 12.16,
+      "default_weighted_cny": 38
+    },
+    {
+      "rank": 2,
+      "id": "latentide",
+      "self": true,
+      "name": {
+        "zh": "微澜 Latentide（本站）",
+        "en": "Latentide (this site)"
+      },
+      "site": "https://latentide.com",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "唯一分组",
+          "en": "single group"
+        },
+        "input": 0.6,
+        "output": 3,
+        "cache_read": 0.03,
+        "cache_write_5m": 0.75,
+        "cache_write_1h": 1.2
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "reference",
+        "source": null
+      },
+      "topup_fee": 0,
+      "note": {
+        "zh": "本站充值汇率登录后才可见，按统一参考价 ¥7.3/$ 计算；支付宝按当日市场汇率 +2% 结算，不用于排序。",
+        "en": "Our top-up rate is only visible after sign-in, so we use the ¥7.3/$ reference like everyone else. Alipay top-ups settle at the daily market rate +2%; this does not affect ranking."
+      },
+      "price_sources": [
+        "https://latentide.com/api/public/catalog",
+        "https://latentide.com/models/claude-opus-5-5"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/latentide.com",
+        "median": 99,
+        "tests": 16,
+        "signature_pass_rate": 100,
+        "signature_tests": 11
+      },
+      "weighted_cny": 16.64,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": 3,
+      "id": "martllm",
+      "name": {
+        "zh": "MartLLM",
+        "en": "MartLLM"
+      },
+      "site": "https://martllm.com",
+      "model_id": "anthropic/claude-opus-5.5",
+      "cheapest": {
+        "group": {
+          "zh": "核对时最低卖家",
+          "en": "cheapest seller at check time"
+        },
+        "input": 0.6,
+        "output": 2.9999,
+        "cache_read": 0.03,
+        "cache_write_5m": null,
+        "cache_write_1h": null
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "reference",
+        "source": null
+      },
+      "topup_fee": 0.055,
+      "note": {
+        "zh": "多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。",
+        "en": "Multi-seller marketplace; price is the cheapest offer at check time and changes often. Card top-ups cost 5.5% + $0.50; only the 5.5% is included."
+      },
+      "price_sources": [
+        "https://martllm.com/models/anthropic/claude-opus-5.5",
+        "https://martllm.com/llm-api-pricing"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": null,
+      "weighted_cny": 17.56,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": 4,
+      "id": "lmuai",
+      "name": {
+        "zh": "灵眸AI",
+        "en": "LMU AI (灵眸AI)"
+      },
+      "site": "https://api.lmuai.ai",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "AWS 渠道 ×1.2",
+          "en": "AWS channel ×1.2"
+        },
+        "input": 4.8,
+        "output": 24,
+        "cache_read": null,
+        "cache_write_5m": null,
+        "cache_write_1h": null
+      },
+      "default": {
+        "group": {
+          "zh": "Claude Max 渠道 ×2.4",
+          "en": "Claude Max channel ×2.4"
+        },
+        "input": 9.6,
+        "output": 48
+      },
+      "billing": "usd_credit",
+      "rate": {
+        "cny_per_usd": 1,
+        "basis": "self_published",
+        "source": "https://github.com/LMU-AI/claude-api-relay-review"
+      },
+      "topup_fee": 0,
+      "note": {
+        "zh": "按量分组价需登录后查看；表中取对方 GitHub README（2026-11-02）自述的人民币价。",
+        "en": "Per-group prices require sign-in; figures are the CNY prices the provider states in its GitHub README (2026-11-02)."
+      },
+      "price_sources": [
+        "https://github.com/LMU-AI/claude-api-relay-review",
+        "https://api.lmuai.ai/pricing"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/api.lmuai.ai",
+        "median": 91,
+        "tests": 125,
+        "signature_pass_rate": 95.5,
+        "signature_tests": 89
+      },
+      "weighted_cny": 18.24,
+      "default_weighted_cny": 36.48
+    },
+    {
+      "rank": 5,
+      "id": "laozhang",
+      "name": {
+        "zh": "laozhang.ai",
+        "en": "laozhang.ai"
+      },
+      "site": "https://api.laozhang.ai",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "claude_code_saver",
+          "en": "claude_code_saver"
+        },
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write_5m": 2.5,
+        "cache_write_1h": null
+      },
+      "default": {
+        "group": {
+          "zh": "default",
+          "en": "default"
+        },
+        "input": 4,
+        "output": 20
+      },
+      "billing": "usd_credit",
+      "rate": {
+        "cny_per_usd": 7,
+        "basis": "public_api_config",
+        "source": "https://api.laozhang.ai/api/status"
+      },
+      "topup_fee": 0,
+      "note": null,
+      "price_sources": [
+        "https://api.laozhang.ai/api/pricing",
+        "https://api.laozhang.ai/api/status",
+        "https://docs.laozhang.ai/en/models"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/api.laozhang.ai",
+        "median": 93,
+        "tests": 10,
+        "signature_pass_rate": 100,
+        "signature_tests": 2
+      },
+      "weighted_cny": 53.2,
+      "default_weighted_cny": 106.4
+    },
+    {
+      "rank": 6,
+      "id": "apiyi",
+      "name": {
+        "zh": "apiyi",
+        "en": "apiyi"
+      },
+      "site": "https://api.apiyi.com",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "ClaudeCodeReverse",
+          "en": "ClaudeCodeReverse"
+        },
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write_5m": 2.5,
+        "cache_write_1h": null
+      },
+      "default": {
+        "group": {
+          "zh": "default",
+          "en": "default"
+        },
+        "input": 4,
+        "output": 20
+      },
+      "billing": "usd_credit",
+      "rate": {
+        "cny_per_usd": 7,
+        "basis": "public_api_config",
+        "source": "https://api.apiyi.com/api/status"
+      },
+      "topup_fee": 0,
+      "note": null,
+      "price_sources": [
+        "https://api.apiyi.com/api/pricing",
+        "https://api.apiyi.com/api/status"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/api.apiyi.com",
+        "median": 96,
+        "tests": 24,
+        "signature_pass_rate": 75,
+        "signature_tests": 8
+      },
+      "weighted_cny": 53.2,
+      "default_weighted_cny": 106.4
+    },
+    {
+      "rank": 7,
+      "id": "uplinkswitch",
+      "name": {
+        "zh": "UplinkSwitch",
+        "en": "UplinkSwitch"
+      },
+      "site": "https://uplinkswitch.ai",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "唯一价格",
+          "en": "single price"
+        },
+        "input": 2.716,
+        "output": 9.7,
+        "cache_read": 0.1455,
+        "cache_write_5m": null,
+        "cache_write_1h": null
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "reference",
+        "source": null
+      },
+      "topup_fee": 0,
+      "note": null,
+      "price_sources": [
+        "https://uplinkswitch.ai/models/claude-opus-5-5",
+        "https://uplinkswitch.ai/pricing"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": null,
+      "weighted_cny": 55.52,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": 8,
+      "id": "aihubmix",
+      "name": {
+        "zh": "AiHubMix",
+        "en": "AiHubMix"
+      },
+      "site": "https://aihubmix.com",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "唯一价格",
+          "en": "single price"
+        },
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write_5m": 5,
+        "cache_write_1h": 8
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "reference",
+        "source": null
+      },
+      "topup_fee": 0,
+      "note": null,
+      "price_sources": [
+        "https://aihubmix.com/api/v1/models",
+        "https://aihubmix.com/call/mdl_info"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/aihubmix.com",
+        "median": 99,
+        "tests": 58,
+        "signature_pass_rate": 94.1,
+        "signature_tests": 34
+      },
+      "weighted_cny": 110.96,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": 9,
+      "id": "dmxapi",
+      "name": {
+        "zh": "DMXAPI（企业站价格）",
+        "en": "DMXAPI (enterprise site)"
+      },
+      "site": "https://ssvip.dmxapi.com",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "ssvip 企业站",
+          "en": "ssvip enterprise site"
+        },
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write_5m": 5,
+        "cache_write_1h": null
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "public_api_config",
+        "source": "https://ssvip.dmxapi.com/api/status"
+      },
+      "topup_fee": 0,
+      "note": {
+        "zh": "主站 dmxapi.cn、dmxapi.com 的价格未公开，表中是企业站价格。",
+        "en": "Prices on the main sites dmxapi.cn and dmxapi.com are not public; figures are from the enterprise site."
+      },
+      "price_sources": [
+        "https://ssvip.dmxapi.com/api/pricing",
+        "https://ssvip.dmxapi.com/api/status"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/ssvip.dmxapi.com",
+        "median": 99,
+        "tests": 7,
+        "signature_pass_rate": 100,
+        "signature_tests": 2
+      },
+      "weighted_cny": 110.96,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": 10,
+      "id": "openrouter",
+      "name": {
+        "zh": "OpenRouter",
+        "en": "OpenRouter"
+      },
+      "site": "https://openrouter.ai",
+      "model_id": "anthropic/claude-opus-5.5",
+      "cheapest": {
+        "group": {
+          "zh": "唯一价格",
+          "en": "single price"
+        },
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write_5m": 5,
+        "cache_write_1h": 8
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "reference",
+        "source": null
+      },
+      "topup_fee": 0.055,
+      "note": {
+        "zh": "刷卡充值手续费 5.5%（最低 $0.80），表中只计入 5.5%。",
+        "en": "Card top-up fee 5.5% (minimum $0.80); only the 5.5% is included."
+      },
+      "price_sources": [
+        "https://openrouter.ai/api/v1/models",
+        "https://openrouter.ai/docs/faq"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/openrouter.ai",
+        "median": 85,
+        "tests": 14,
+        "signature_pass_rate": 80,
+        "signature_tests": 5
+      },
+      "weighted_cny": 117.06,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": null,
+      "id": "poloapi",
+      "name": {
+        "zh": "poloapi",
+        "en": "poloapi"
+      },
+      "site": "https://poloapi.com",
+      "model_id": null,
+      "cheapest": null,
+      "default": null,
+      "billing": null,
+      "rate": null,
+      "topup_fee": 0,
+      "note": {
+        "zh": "模型页只写「扫码咨询分组折扣」，价格未公开。",
+        "en": "The models page only says to ask for group discounts via WeChat; prices are not public."
+      },
+      "price_sources": [
+        "https://poloapi.com/models"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": null,
+      "weighted_cny": null,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": null,
+      "id": "302ai",
+      "name": {
+        "zh": "302.AI",
+        "en": "302.AI"
+      },
+      "site": "https://302.ai",
+      "model_id": null,
+      "cheapest": null,
+      "default": null,
+      "billing": null,
+      "rate": null,
+      "topup_fee": 0,
+      "note": {
+        "zh": "价格页需要浏览器脚本渲染，价格接口需要 Key，未取得公开价格。",
+        "en": "The pricing page needs JavaScript and the pricing API needs a key; no public price obtained."
+      },
+      "price_sources": [
+        "https://302.ai/pricing/"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/api.302.ai",
+        "median": 98,
+        "tests": 10,
+        "signature_pass_rate": 100,
+        "signature_tests": 7
+      },
+      "weighted_cny": null,
+      "default_weighted_cny": null
+    },
+    {
+      "rank": null,
+      "id": "aicodewith",
+      "name": {
+        "zh": "AICodeWith",
+        "en": "AICodeWith"
+      },
+      "site": "https://api.aicodewith.com",
+      "model_id": null,
+      "cheapest": null,
+      "default": null,
+      "billing": null,
+      "rate": null,
+      "topup_fee": 0,
+      "note": {
+        "zh": "价格接口需要 Key，未取得公开价格。",
+        "en": "The pricing API needs a key; no public price obtained."
+      },
+      "price_sources": [
+        "https://api.aicodewith.com/api/pricing"
+      ],
+      "checked": "2026-11-27",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/api.aicodewith.com",
+        "median": 79,
+        "tests": 13,
+        "signature_pass_rate": 11.1,
+        "signature_tests": 9
+      },
+      "weighted_cny": null,
+      "default_weighted_cny": null
+    }
+  ]
+}
