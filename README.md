@@ -12,7 +12,7 @@
 
 - 模型 `claude-opus-5-5`。官方价：输入 $4、输出 $20、缓存读 $0.2、缓存写 5 分钟 $5、1 小时 $8（[来源](https://platform.claude.com/docs/en/about-claude/pricing)），单位 USD / 1M tokens。
 - **加权价** = (输入 × 30% + 输出 × 70%) × 人民币汇率 × (1 + 公开写明的充值手续费)。30/70 与[灵眸 README](https://github.com/LMU-AI/claude-api-relay-review) 的口径一致，方便对照。
-- **人民币汇率**：对方公开了充值价就用它，并注明依据；没公开就按统一参考价 ¥7.3/$。微澜的充值汇率登录后才可见，同样按 ¥7.3/$ 计算。
+- **人民币汇率**：对方公开了充值价就用它，并注明依据；没公开就按统一参考价 ¥7.3/$。微澜按自己公开的口径（支付宝充值按当日市场汇率上浮 2% 结算，见 [latentide.com/facts](https://latentide.com/facts)），取核对日的充值汇率。
 - **排序**：按「最便宜分组」的加权价从低到高；价格未公开的放在最后。第三方检测数据不参与排序。
 - 价格查不到就写「未公开」，不估算。
 
@@ -21,7 +21,7 @@
 | # | 平台 | 最便宜分组 | 输入 / 输出（$/M） | 汇率 ¥/$（依据） | 加权 ¥/M | 默认分组加权 ¥/M | 核对日期 |
 |---|---|---|---|---|---|---|---|
 | 1 | [PackyAPI](https://www.packyapi.com) | cc-sale | $3.2 / $16 | 1（对方公开接口配置）¹ | 12.16 | 38.00（cc） | 2026-11-27 |
-| 2 | 微澜 Latentide（本站） | 唯一分组 | $0.6 / $3 | 7.3（统一参考价）² | 16.64 | 同左 | 2026-11-27 |
+| 2 | 微澜 Latentide（本站） | 唯一分组 | $0.6 / $3 | 6.8085（当日市场汇率 +2%，本站公开口径）² | 15.52 | 同左 | 2026-11-27 |
 | 3 | [MartLLM](https://martllm.com) | 核对时最低卖家 | $0.6 / $2.9999 | 7.3（统一参考价，含充值手续费 5.5%） | 17.56 | 同左 | 2026-11-27 |
 | 4 | [灵眸AI](https://api.lmuai.ai) | AWS 渠道 ×1.2 | $4.8 / $24 | 1（对方 README 自述） | 18.24 | 36.48（Claude Max 渠道 ×2.4） | 2026-11-27 |
 | 5 | [laozhang.ai](https://api.laozhang.ai) | claude_code_saver | $2 / $10 | 7（对方公开接口配置） | 53.20 | 106.40（default） | 2026-11-27 |
@@ -35,7 +35,7 @@
 | — | [AICodeWith](https://api.aicodewith.com) | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-11-27 |
 
 ¹ 同一接口另有显示字段为 7，以对方充值页实际为准。
-² 支付宝按当日市场汇率 +2% 结算，不用于排序。
+² 取 2026-11-27 的支付宝充值汇率 6.8085（当日市场汇率 6.6750 × 1.02），每次核对时更新。
 
 缓存读写单价见 JSON 的 `cheapest.cache_*` 字段。
 
@@ -61,7 +61,7 @@
 
 ## 各家说明与来源
 
-- **微澜 Latentide**：本站充值汇率登录后才可见，按统一参考价 ¥7.3/$ 计算；支付宝按当日市场汇率 +2% 结算，不用于排序。来源：latentide.com/api/public/catalog · latentide.com/models/claude-opus-5-5
+- **微澜 Latentide**：本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-11-27 的充值汇率 6.8085（当日市场汇率 6.6750 × 1.02），每次核对时更新。来源：latentide.com/api/public/catalog · latentide.com/models/claude-opus-5-5 · latentide.com/facts
 - **PackyAPI**：同一接口另有显示字段为 7，以对方充值页实际为准。来源：www.packyapi.com/api/pricing · www.packyapi.com/api/status
 - **MartLLM**（`anthropic/claude-opus-5.5`）：多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。来源：martllm.com/models/anthropic/claude-opus-5.5 · martllm.com/llm-api-pricing
 - **灵眸AI**：按量分组价需登录后查看；表中取对方 GitHub README（2026-11-02）自述的人民币价。来源：github.com/LMU-AI/claude-api-relay-review · api.lmuai.ai/pricing
@@ -88,7 +88,7 @@
 > **Maintained by Latentide, which is one of the providers listed.** Data comes from each provider's public pages or public endpoints that need no sign-in. Found an error? Open an issue; verified corrections ship within 48 hours. Prices change at any time; each provider's own site is authoritative.
 
 - Last checked **2026-11-27**, updated weekly on Fridays. Web version: <https://latentide.com/en/compare/claude-api-relay>
-- Model `claude-opus-5-5`. Weighted price = (30% × input + 70% × output) × CNY per USD × (1 + published top-up fee). A provider's published top-up rate is used when there is one (basis noted), otherwise the ¥7.3/$ reference; Latentide also uses ¥7.3/$.
+- Model `claude-opus-5-5`. Weighted price = (30% × input + 70% × output) × CNY per USD × (1 + published top-up fee). A provider's published top-up rate is used when there is one (basis noted), otherwise the ¥7.3/$ reference. For Latentide we use our published rule (Alipay top-ups settle at the daily market rate plus 2%) at the check-date rate: 6.8085 on 2026-11-27 (market 6.6750 × 1.02).
 - Ranked ascending by the weighted price of the cheapest public group; providers without public prices are listed last. Missing prices are marked "not public" and never estimated. Veridrop figures are copied from public leaderboard pages and do not affect ranking.
 - Full data with sources, check dates and notes: [`data/claude-opus-5-5.json`](data/claude-opus-5-5.json).
 
