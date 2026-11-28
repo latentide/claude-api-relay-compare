@@ -20,7 +20,17 @@
     },
     "reference_cny_per_usd": 7.3,
     "weighted_cny_formula": "(0.3 × input + 0.7 × output) × CNY-per-USD × (1 + published top-up fee)",
-    "ranking": "Ascending by weighted CNY of the cheapest public group; providers without public prices are listed last. Veridrop data does not affect ranking."
+    "ranking": "Ascending by weighted CNY of the cheapest public group; providers without public prices are listed last. Veridrop data does not affect ranking.",
+    "verification": {
+      "source": "https://veridrop.app",
+      "checked": "2026-11-27",
+      "doubtful_if": {
+        "signature_pass_rate_below": 80,
+        "median_below": 90,
+        "tests_below": 5
+      },
+      "rule": "Flagged \"verification doubtful\" when the Veridrop Claude thinking-signature pass rate is below 80%, the Veridrop median is below 90, or there are fewer than 5 Veridrop tests. Providers without Veridrop data are \"unverified\", which is not a doubtful flag. Flags never change the price ranking."
+    }
   },
   "providers": [
     {
@@ -74,6 +84,13 @@
         "signature_pass_rate": 44.1,
         "signature_tests": 102
       },
+      "verification": {
+        "status": "doubtful",
+        "reasons": [
+          "signature_pass_rate",
+          "median"
+        ]
+      },
       "weighted_cny": 12.16,
       "default_weighted_cny": 38
     },
@@ -126,8 +143,13 @@
         "signature_pass_rate": 100,
         "signature_tests": 11
       },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
       "weighted_cny": 15.52,
-      "default_weighted_cny": null
+      "default_weighted_cny": null,
+      "verified_rank": 1
     },
     {
       "rank": 3,
@@ -167,6 +189,10 @@
       ],
       "checked": "2026-11-27",
       "veridrop": null,
+      "verification": {
+        "status": "unverified",
+        "reasons": []
+      },
       "weighted_cny": 17.56,
       "default_weighted_cny": null
     },
@@ -221,8 +247,13 @@
         "signature_pass_rate": 95.5,
         "signature_tests": 89
       },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
       "weighted_cny": 18.24,
-      "default_weighted_cny": 36.48
+      "default_weighted_cny": 36.48,
+      "verified_rank": 2
     },
     {
       "rank": 5,
@@ -273,8 +304,13 @@
         "signature_pass_rate": 100,
         "signature_tests": 2
       },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
       "weighted_cny": 53.2,
-      "default_weighted_cny": 106.4
+      "default_weighted_cny": 106.4,
+      "verified_rank": 3
     },
     {
       "rank": 6,
@@ -324,6 +360,12 @@
         "signature_pass_rate": 75,
         "signature_tests": 8
       },
+      "verification": {
+        "status": "doubtful",
+        "reasons": [
+          "signature_pass_rate"
+        ]
+      },
       "weighted_cny": 53.2,
       "default_weighted_cny": 106.4
     },
@@ -362,6 +404,10 @@
       ],
       "checked": "2026-11-27",
       "veridrop": null,
+      "verification": {
+        "status": "unverified",
+        "reasons": []
+      },
       "weighted_cny": 55.52,
       "default_weighted_cny": null
     },
@@ -406,8 +452,13 @@
         "signature_pass_rate": 94.1,
         "signature_tests": 34
       },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
       "weighted_cny": 110.96,
-      "default_weighted_cny": null
+      "default_weighted_cny": null,
+      "verified_rank": 4
     },
     {
       "rank": 9,
@@ -453,8 +504,13 @@
         "signature_pass_rate": 100,
         "signature_tests": 2
       },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
       "weighted_cny": 110.96,
-      "default_weighted_cny": null
+      "default_weighted_cny": null,
+      "verified_rank": 5
     },
     {
       "rank": 10,
@@ -500,6 +556,12 @@
         "signature_pass_rate": 80,
         "signature_tests": 5
       },
+      "verification": {
+        "status": "doubtful",
+        "reasons": [
+          "median"
+        ]
+      },
       "weighted_cny": 117.06,
       "default_weighted_cny": null
     },
@@ -526,6 +588,10 @@
       ],
       "checked": "2026-11-27",
       "veridrop": null,
+      "verification": {
+        "status": "unverified",
+        "reasons": []
+      },
       "weighted_cny": null,
       "default_weighted_cny": null
     },
@@ -558,6 +624,10 @@
         "signature_pass_rate": 100,
         "signature_tests": 7
       },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
       "weighted_cny": null,
       "default_weighted_cny": null
     },
@@ -589,6 +659,13 @@
         "tests": 13,
         "signature_pass_rate": 11.1,
         "signature_tests": 9
+      },
+      "verification": {
+        "status": "doubtful",
+        "reasons": [
+          "signature_pass_rate",
+          "median"
+        ]
       },
       "weighted_cny": null,
       "default_weighted_cny": null
