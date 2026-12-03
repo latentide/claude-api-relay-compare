@@ -96,63 +96,6 @@
     },
     {
       "rank": 2,
-      "id": "latentide",
-      "self": true,
-      "name": {
-        "zh": "微澜 Latentide（本站）",
-        "en": "Latentide (this site)"
-      },
-      "site": "https://latentide.com",
-      "model_id": "claude-opus-5-5",
-      "cheapest": {
-        "group": {
-          "zh": "唯一分组",
-          "en": "single group"
-        },
-        "input": 0.6,
-        "output": 3,
-        "cache_read": 0.03,
-        "cache_write_5m": 0.75,
-        "cache_write_1h": 1.2
-      },
-      "default": null,
-      "billing": "usd",
-      "rate": {
-        "cny_per_usd": 6.8085,
-        "basis": "self_live",
-        "source": "https://latentide.com/facts",
-        "market_cny_per_usd": 6.675,
-        "markup_percent": 2,
-        "rate_date": "2026-11-27"
-      },
-      "topup_fee": 0,
-      "note": {
-        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-11-27 的充值汇率 6.8085（当日市场汇率 6.6750 × 1.02），每次核对时更新。",
-        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. The table uses the 2026-11-27 top-up rate of 6.8085 (market rate 6.6750 × 1.02) and is updated at each check."
-      },
-      "price_sources": [
-        "https://latentide.com/api/public/catalog",
-        "https://latentide.com/models/claude-opus-5-5",
-        "https://latentide.com/facts"
-      ],
-      "checked": "2026-11-27",
-      "veridrop": {
-        "url": "https://veridrop.app/leaderboard/latentide.com",
-        "median": 99,
-        "tests": 16,
-        "signature_pass_rate": 100,
-        "signature_tests": 11
-      },
-      "verification": {
-        "status": "passed",
-        "reasons": []
-      },
-      "weighted_cny": 15.52,
-      "default_weighted_cny": null,
-      "verified_rank": 1
-    },
-    {
-      "rank": 3,
       "id": "martllm",
       "name": {
         "zh": "MartLLM",
@@ -197,7 +140,7 @@
       "default_weighted_cny": null
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "lmuai",
       "name": {
         "zh": "灵眸AI",
@@ -253,6 +196,63 @@
       },
       "weighted_cny": 18.24,
       "default_weighted_cny": 36.48,
+      "verified_rank": 1
+    },
+    {
+      "rank": 4,
+      "id": "latentide",
+      "self": true,
+      "name": {
+        "zh": "微澜 Latentide（本站）",
+        "en": "Latentide (this site)"
+      },
+      "site": "https://latentide.com",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "唯一分组",
+          "en": "single group"
+        },
+        "input": 0.759,
+        "output": 3.795,
+        "cache_read": 0.03795,
+        "cache_write_5m": 0.94875,
+        "cache_write_1h": 1.518
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 6.8085,
+        "basis": "self_live",
+        "source": "https://latentide.com/facts",
+        "market_cny_per_usd": 6.675,
+        "markup_percent": 2,
+        "rate_date": "2026-11-27"
+      },
+      "topup_fee": 0,
+      "note": {
+        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-11-27 的充值汇率 6.8085（当日市场汇率 6.6750 × 1.02），每次核对时更新。2026-12-03 本站调价后更新了本行价格，汇率仍取 2026-11-27 的充值汇率，周五复核时一并更新。",
+        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. The table uses the 2026-11-27 top-up rate of 6.8085 (market rate 6.6750 × 1.02) and is updated at each check. Prices in this row were updated on 2026-12-03 after our price change; the rate is still the 2026-11-27 top-up rate and will be refreshed at the Friday check."
+      },
+      "price_sources": [
+        "https://latentide.com/api/public/catalog",
+        "https://latentide.com/models/claude-opus-5-5",
+        "https://latentide.com/facts"
+      ],
+      "checked": "2026-12-03",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/latentide.com",
+        "median": 99,
+        "tests": 16,
+        "signature_pass_rate": 100,
+        "signature_tests": 11
+      },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
+      "weighted_cny": 19.64,
+      "default_weighted_cny": null,
       "verified_rank": 2
     },
     {
