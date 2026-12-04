@@ -167,11 +167,11 @@
           "zh": "唯一分组",
           "en": "single group"
         },
-        "input": 0.759,
-        "output": 3.795,
-        "cache_read": 0.03795,
-        "cache_write_5m": 0.94875,
-        "cache_write_1h": 1.518
+        "input": 0.92,
+        "output": 4.6,
+        "cache_read": 0.046,
+        "cache_write_5m": 1.15,
+        "cache_write_1h": 1.84
       },
       "default": null,
       "billing": "usd",
@@ -205,7 +205,7 @@
         "status": "passed",
         "reasons": []
       },
-      "weighted_cny": 19.63,
+      "weighted_cny": 23.8,
       "default_weighted_cny": null,
       "verified_rank": 2
     },
