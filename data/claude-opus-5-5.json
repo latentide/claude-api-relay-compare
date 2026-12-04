@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-11-27",
+  "checked": "2026-12-04",
   "model": "claude-opus-5-5",
   "maintainer": "Latentide（微澜）",
   "conflict_of_interest": "This table is maintained by Latentide, which is one of the providers listed.",
@@ -23,13 +23,13 @@
     "ranking": "Ascending by weighted CNY of the cheapest public group; providers without public prices are listed last. Veridrop data does not affect ranking.",
     "verification": {
       "source": "https://veridrop.app",
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "doubtful_if": {
         "signature_pass_rate_below": 80,
         "median_below": 90,
         "tests_below": 5
       },
-      "rule": "Flagged \"verification doubtful\" when the Veridrop Claude thinking-signature pass rate is below 80%, the Veridrop median is below 90, or there are fewer than 5 Veridrop tests. Providers without Veridrop data are \"unverified\", which is not a doubtful flag. Flags never change the price ranking."
+      "rule": "Flagged \"verification doubtful\" when the Veridrop Claude thinking-signature pass rate is below 80%, or the Veridrop median is below 90, or there are fewer than 5 Veridrop tests. Providers without Veridrop data are marked \"not third-party verified\", which is not a doubtful flag. Flags never change the price ranking."
     }
   },
   "providers": [
@@ -76,13 +76,13 @@
         "https://www.packyapi.com/api/pricing",
         "https://www.packyapi.com/api/status"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/www.packyapi.com",
         "median": 82,
-        "tests": 171,
-        "signature_pass_rate": 44.1,
-        "signature_tests": 102
+        "tests": 172,
+        "signature_pass_rate": 44.7,
+        "signature_tests": 103
       },
       "verification": {
         "status": "doubtful",
@@ -96,51 +96,6 @@
     },
     {
       "rank": 2,
-      "id": "martllm",
-      "name": {
-        "zh": "MartLLM",
-        "en": "MartLLM"
-      },
-      "site": "https://martllm.com",
-      "model_id": "anthropic/claude-opus-5.5",
-      "cheapest": {
-        "group": {
-          "zh": "核对时最低卖家",
-          "en": "cheapest seller at check time"
-        },
-        "input": 0.6,
-        "output": 2.9999,
-        "cache_read": 0.03,
-        "cache_write_5m": null,
-        "cache_write_1h": null
-      },
-      "default": null,
-      "billing": "usd",
-      "rate": {
-        "cny_per_usd": 7.3,
-        "basis": "reference",
-        "source": null
-      },
-      "topup_fee": 0.055,
-      "note": {
-        "zh": "多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。",
-        "en": "Multi-seller marketplace; price is the cheapest offer at check time and changes often. Card top-ups cost 5.5% + $0.50; only the 5.5% is included."
-      },
-      "price_sources": [
-        "https://martllm.com/models/anthropic/claude-opus-5.5",
-        "https://martllm.com/llm-api-pricing"
-      ],
-      "checked": "2026-11-27",
-      "veridrop": null,
-      "verification": {
-        "status": "unverified",
-        "reasons": []
-      },
-      "weighted_cny": 17.56,
-      "default_weighted_cny": null
-    },
-    {
-      "rank": 3,
       "id": "lmuai",
       "name": {
         "zh": "灵眸AI",
@@ -182,13 +137,13 @@
         "https://github.com/LMU-AI/claude-api-relay-review",
         "https://api.lmuai.ai/pricing"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.lmuai.ai",
-        "median": 91,
-        "tests": 125,
-        "signature_pass_rate": 95.5,
-        "signature_tests": 89
+        "median": 92,
+        "tests": 136,
+        "signature_pass_rate": 95.8,
+        "signature_tests": 95
       },
       "verification": {
         "status": "passed",
@@ -199,9 +154,8 @@
       "verified_rank": 1
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "latentide",
-      "self": true,
       "name": {
         "zh": "微澜 Latentide（本站）",
         "en": "Latentide (this site)"
@@ -213,47 +167,92 @@
           "zh": "唯一分组",
           "en": "single group"
         },
-        "input": 0.759,
-        "output": 3.795,
-        "cache_read": 0.03795,
-        "cache_write_5m": 0.94875,
-        "cache_write_1h": 1.518
+        "input": 0.92,
+        "output": 4.6,
+        "cache_read": 0.046,
+        "cache_write_5m": 1.15,
+        "cache_write_1h": 1.84
       },
       "default": null,
       "billing": "usd",
       "rate": {
-        "cny_per_usd": 6.8085,
+        "cny_per_usd": 6.8069,
         "basis": "self_live",
         "source": "https://latentide.com/facts",
-        "market_cny_per_usd": 6.675,
+        "market_cny_per_usd": 6.6734,
         "markup_percent": 2,
-        "rate_date": "2026-11-27"
+        "rate_date": "2026-12-04"
       },
       "topup_fee": 0,
       "note": {
-        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-11-27 的充值汇率 6.8085（当日市场汇率 6.6750 × 1.02），每次核对时更新。2026-12-03 本站调价后更新了本行价格，汇率仍取 2026-11-27 的充值汇率，周五复核时一并更新。",
-        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. The table uses the 2026-11-27 top-up rate of 6.8085 (market rate 6.6750 × 1.02) and is updated at each check. Prices in this row were updated on 2026-12-03 after our price change; the rate is still the 2026-11-27 top-up rate and will be refreshed at the Friday check."
+        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-12-04 的充值汇率 6.8069（当日市场汇率 6.6734 × 1.02），每次核对时更新。",
+        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. The table uses the 2026-12-04 top-up rate of 6.8069 (market rate 6.6734 × 1.02) and is updated at each check."
       },
       "price_sources": [
         "https://latentide.com/api/public/catalog",
         "https://latentide.com/models/claude-opus-5-5",
         "https://latentide.com/facts"
       ],
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/latentide.com",
         "median": 99,
-        "tests": 16,
+        "tests": 22,
         "signature_pass_rate": 100,
-        "signature_tests": 11
+        "signature_tests": 17
       },
       "verification": {
         "status": "passed",
         "reasons": []
       },
-      "weighted_cny": 19.64,
+      "weighted_cny": 23.8,
       "default_weighted_cny": null,
       "verified_rank": 2
+    },
+    {
+      "rank": 4,
+      "id": "martllm",
+      "name": {
+        "zh": "MartLLM",
+        "en": "MartLLM"
+      },
+      "site": "https://martllm.com",
+      "model_id": "anthropic/claude-opus-5.5",
+      "cheapest": {
+        "group": {
+          "zh": "核对时最低卖家",
+          "en": "cheapest seller at check time"
+        },
+        "input": 0.9438,
+        "output": 4.7191,
+        "cache_read": 0.0472,
+        "cache_write_5m": null,
+        "cache_write_1h": null
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "reference",
+        "source": null
+      },
+      "topup_fee": 0.055,
+      "note": {
+        "zh": "多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。",
+        "en": "Multi-seller marketplace; price is the cheapest offer at check time and changes often. Card top-ups cost 5.5% + $0.50; only the 5.5% is included."
+      },
+      "price_sources": [
+        "https://martllm.com/models/anthropic/claude-opus-5.5",
+        "https://martllm.com/llm-api-pricing"
+      ],
+      "checked": "2026-12-04",
+      "veridrop": null,
+      "verification": {
+        "status": "unverified",
+        "reasons": []
+      },
+      "weighted_cny": 27.62,
+      "default_weighted_cny": null
     },
     {
       "rank": 5,
@@ -296,11 +295,11 @@
         "https://api.laozhang.ai/api/status",
         "https://docs.laozhang.ai/en/models"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.laozhang.ai",
-        "median": 93,
-        "tests": 10,
+        "median": 99,
+        "tests": 11,
         "signature_pass_rate": 100,
         "signature_tests": 2
       },
@@ -352,11 +351,11 @@
         "https://api.apiyi.com/api/pricing",
         "https://api.apiyi.com/api/status"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.apiyi.com",
         "median": 96,
-        "tests": 24,
+        "tests": 26,
         "signature_pass_rate": 75,
         "signature_tests": 8
       },
@@ -383,9 +382,9 @@
           "zh": "唯一价格",
           "en": "single price"
         },
-        "input": 2.716,
-        "output": 9.7,
-        "cache_read": 0.1455,
+        "input": 2.8,
+        "output": 10,
+        "cache_read": 0.15,
         "cache_write_5m": null,
         "cache_write_1h": null
       },
@@ -402,13 +401,13 @@
         "https://uplinkswitch.ai/models/claude-opus-5-5",
         "https://uplinkswitch.ai/pricing"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": null,
       "verification": {
         "status": "unverified",
         "reasons": []
       },
-      "weighted_cny": 55.52,
+      "weighted_cny": 57.23,
       "default_weighted_cny": null
     },
     {
@@ -444,13 +443,13 @@
         "https://aihubmix.com/api/v1/models",
         "https://aihubmix.com/call/mdl_info"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/aihubmix.com",
         "median": 99,
-        "tests": 58,
-        "signature_pass_rate": 94.1,
-        "signature_tests": 34
+        "tests": 59,
+        "signature_pass_rate": 94.3,
+        "signature_tests": 35
       },
       "verification": {
         "status": "passed",
@@ -496,7 +495,7 @@
         "https://ssvip.dmxapi.com/api/pricing",
         "https://ssvip.dmxapi.com/api/status"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/ssvip.dmxapi.com",
         "median": 99,
@@ -548,13 +547,13 @@
         "https://openrouter.ai/api/v1/models",
         "https://openrouter.ai/docs/faq"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/openrouter.ai",
         "median": 85,
-        "tests": 14,
-        "signature_pass_rate": 80,
-        "signature_tests": 5
+        "tests": 15,
+        "signature_pass_rate": 83.3,
+        "signature_tests": 6
       },
       "verification": {
         "status": "doubtful",
@@ -586,7 +585,7 @@
       "price_sources": [
         "https://poloapi.com/models"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": null,
       "verification": {
         "status": "unverified",
@@ -616,7 +615,7 @@
       "price_sources": [
         "https://302.ai/pricing/"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.302.ai",
         "median": 98,
@@ -652,7 +651,7 @@
       "price_sources": [
         "https://api.aicodewith.com/api/pricing"
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-04",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.aicodewith.com",
         "median": 79,

@@ -2,11 +2,11 @@
 
 > **本表由微澜维护，利益相关。** 微澜（Latentide）是表中的一家。数据来自各家公开页面或无需登录的公开接口，如有错误请提 Issue，核实后 48 小时内更正。价格随时变动，以各家官网为准。
 
-- 最后核对：**2026-11-27**（每周五更新）；本站一行价格已于 2026-12-03 本站调价后更新
+- 最后核对：**2026-12-04**（每周五更新）
 - 网页版：[中文](https://latentide.com/compare/claude-api-relay) · [English](https://latentide.com/en/compare/claude-api-relay)
 - 机器可读数据：[`data/claude-opus-5-5.json`](data/claude-opus-5-5.json)；历次改动见提交记录
 
-在未触发「验证存疑」规则、且有公开价格的 5 家中转站里，**加权价最低的是灵眸AI（18.24 ¥/M）**，微澜 19.64 ¥/M 排第 2（其他各家核对于 2026-11-27，微澜为 2026-12-03 调价后的价格）。按全部平台的价格排名，微澜排第 4。见[只看验证通过](#只看验证通过按价格)。
+在未触发「验证存疑」规则、且有公开价格的 5 家中转站里，**加权价最低的是灵眸AI（18.24 ¥/M）**，微澜 23.80 ¥/M 排第 2（2026-12-04 核对，微澜为当日 10:15 调价后的价格 $0.92 / $4.60）。按全部平台的价格排名，微澜排第 3。见[只看验证通过](#只看验证通过按价格)。
 
 [English summary below](#english)
 
@@ -23,22 +23,22 @@
 
 | # | 平台 | 第三方验证 | 最便宜分组 | 输入 / 输出（$/M） | 汇率 ¥/$（依据） | 加权 ¥/M | 默认分组加权 ¥/M | 核对日期 |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [PackyAPI](https://www.packyapi.com) | ⚠ 验证存疑：签名通过率 44.1%（102 次）· 中位分 82 · 171 次检测（[Veridrop](https://veridrop.app/leaderboard/www.packyapi.com)，2026-11-27） | cc-sale | $3.2 / $16 | 1（对方公开接口配置）¹ | 12.16 | 38.00（cc） | 2026-11-27 |
-| 2 | [MartLLM](https://martllm.com) | 未经第三方验证 | 核对时最低卖家 | $0.6 / $2.9999 | 7.3（统一参考价，含充值手续费 5.5%） | 17.56 | 同左 | 2026-11-27 |
-| 3 | [灵眸AI](https://api.lmuai.ai) | 通过（Veridrop） | AWS 渠道 ×1.2 | $4.8 / $24 | 1（对方 README 自述） | 18.24 | 36.48（Claude Max 渠道 ×2.4） | 2026-11-27 |
-| 4 | 微澜 Latentide（本站） | 通过（Veridrop） | 唯一分组 | $0.759 / $3.795 | 6.8085（当日市场汇率 +2%，本站公开口径）² | 19.64 | 同左 | 2026-12-03 |
-| 5 | [laozhang.ai](https://api.laozhang.ai) | 通过（Veridrop） | claude_code_saver | $2 / $10 | 7（对方公开接口配置） | 53.20 | 106.40（default） | 2026-11-27 |
-| 6 | [apiyi](https://api.apiyi.com) | ⚠ 验证存疑：签名通过率 75%（8 次）· 中位分 96 · 24 次检测（[Veridrop](https://veridrop.app/leaderboard/api.apiyi.com)，2026-11-27） | ClaudeCodeReverse | $2 / $10 | 7（对方公开接口配置） | 53.20 | 106.40（default） | 2026-11-27 |
-| 7 | [UplinkSwitch](https://uplinkswitch.ai) | 未经第三方验证 | 唯一价格 | $2.716 / $9.7 | 7.3（统一参考价） | 55.52 | 同左 | 2026-11-27 |
-| 8 | [AiHubMix](https://aihubmix.com) | 通过（Veridrop） | 唯一价格 | $4 / $20 | 7.3（统一参考价） | 110.96 | 同左 | 2026-11-27 |
-| 9 | [DMXAPI（企业站价格）](https://ssvip.dmxapi.com) | 通过（Veridrop） | ssvip 企业站 | $4 / $20 | 7.3（对方公开接口配置） | 110.96 | 同左 | 2026-11-27 |
-| 10 | [OpenRouter](https://openrouter.ai) | ⚠ 验证存疑：签名通过率 80%（5 次）· 中位分 85 · 14 次检测（[Veridrop](https://veridrop.app/leaderboard/openrouter.ai)，2026-11-27） | 唯一价格 | $4 / $20 | 7.3（统一参考价，含充值手续费 5.5%） | 117.06 | 同左 | 2026-11-27 |
-| — | [poloapi](https://poloapi.com) | 未经第三方验证 | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-11-27 |
-| — | [302.AI](https://302.ai) | 通过（Veridrop） | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-11-27 |
-| — | [AICodeWith](https://api.aicodewith.com) | ⚠ 验证存疑：签名通过率 11.1%（9 次）· 中位分 79 · 13 次检测（[Veridrop](https://veridrop.app/leaderboard/api.aicodewith.com)，2026-11-27） | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-11-27 |
+| 1 | [PackyAPI](https://www.packyapi.com) | ⚠ 验证存疑：签名通过率 44.7%（103 次）· 中位分 82 · 172 次检测（[Veridrop](https://veridrop.app/leaderboard/www.packyapi.com)，2026-12-04） | cc-sale | $3.2 / $16 | 1（对方公开接口配置）¹ | 12.16 | 38.00（cc） | 2026-12-04 |
+| 2 | [灵眸AI](https://api.lmuai.ai) | 通过（Veridrop） | AWS 渠道 ×1.2 | $4.8 / $24 | 1（对方 README 自述） | 18.24 | 36.48（Claude Max 渠道 ×2.4） | 2026-12-04 |
+| 3 | 微澜 Latentide（本站） | 通过（Veridrop） | 唯一分组 | $0.92 / $4.6 | 6.8069（当日市场汇率 +2%，本站公开口径）² | 23.80 | 同左 | 2026-12-04 |
+| 4 | [MartLLM](https://martllm.com) | 未经第三方验证 | 核对时最低卖家 | $0.9438 / $4.7191 | 7.3（统一参考价，含充值手续费 5.5%） | 27.62 | 同左 | 2026-12-04 |
+| 5 | [laozhang.ai](https://api.laozhang.ai) | 通过（Veridrop） | claude_code_saver | $2 / $10 | 7（对方公开接口配置） | 53.20 | 106.40（default） | 2026-12-04 |
+| 6 | [apiyi](https://api.apiyi.com) | ⚠ 验证存疑：签名通过率 75%（8 次）· 中位分 96 · 26 次检测（[Veridrop](https://veridrop.app/leaderboard/api.apiyi.com)，2026-12-04） | ClaudeCodeReverse | $2 / $10 | 7（对方公开接口配置） | 53.20 | 106.40（default） | 2026-12-04 |
+| 7 | [UplinkSwitch](https://uplinkswitch.ai) | 未经第三方验证 | 唯一价格 | $2.8 / $10 | 7.3（统一参考价） | 57.23 | 同左 | 2026-12-04 |
+| 8 | [AiHubMix](https://aihubmix.com) | 通过（Veridrop） | 唯一价格 | $4 / $20 | 7.3（统一参考价） | 110.96 | 同左 | 2026-12-04 |
+| 9 | [DMXAPI（企业站价格）](https://ssvip.dmxapi.com) | 通过（Veridrop） | ssvip 企业站 | $4 / $20 | 7.3（对方公开接口配置） | 110.96 | 同左 | 2026-12-04 |
+| 10 | [OpenRouter](https://openrouter.ai) | ⚠ 验证存疑：签名通过率 83.3%（6 次）· 中位分 85 · 15 次检测（[Veridrop](https://veridrop.app/leaderboard/openrouter.ai)，2026-12-04） | 唯一价格 | $4 / $20 | 7.3（统一参考价，含充值手续费 5.5%） | 117.06 | 同左 | 2026-12-04 |
+| — | [poloapi](https://poloapi.com) | 未经第三方验证 | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-12-04 |
+| — | [302.AI](https://302.ai) | 通过（Veridrop） | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-12-04 |
+| — | [AICodeWith](https://api.aicodewith.com) | ⚠ 验证存疑：签名通过率 11.1%（9 次）· 中位分 79 · 13 次检测（[Veridrop](https://veridrop.app/leaderboard/api.aicodewith.com)，2026-12-04） | 未公开 | 未公开 | 未公开 | 未公开 | 未公开 | 2026-12-04 |
 
 ¹ 同一接口另有显示字段为 7，以对方充值页实际为准。
-² 取 2026-11-27 的支付宝充值汇率 6.8085（当日市场汇率 6.6750 × 1.02），每次核对时更新。价格为 2026-12-03 本站调价后的价格，汇率周五复核时一并更新。
+² 取 2026-12-04 的支付宝充值汇率 6.8069（当日市场汇率 6.6734 × 1.02），每次核对时更新。
 
 缓存读写单价见 JSON 的 `cheapest.cache_*` 字段。
 
@@ -48,10 +48,10 @@
 
 | # | 平台 | 加权 ¥/M | Veridrop 中位分 | 检测次数 | Claude 签名通过率（次数） |
 |---|---|---|---|---|---|
-| 1 | 灵眸AI | 18.24 | 91 | 125 | 95.5%（89） |
-| 2 | 微澜 Latentide（本站） | 19.64 | 99 | 16 | 100%（11） |
-| 3 | laozhang.ai | 53.20 | 93 | 10 | 100%（2） |
-| 4 | AiHubMix | 110.96 | 99 | 58 | 94.1%（34） |
+| 1 | 灵眸AI | 18.24 | 92 | 136 | 95.8%（95） |
+| 2 | 微澜 Latentide（本站） | 23.80 | 99 | 22 | 100%（17） |
+| 3 | laozhang.ai | 53.20 | 99 | 11 | 100%（2） |
+| 4 | AiHubMix | 110.96 | 99 | 59 | 94.3%（35） |
 | 5 | DMXAPI（企业站价格） | 110.96 | 99 | 7 | 100%（2） |
 
 ## 第三方检测（Veridrop）
@@ -60,23 +60,23 @@
 
 | 平台 | Veridrop 中位分 | 检测次数 | Claude 签名通过率（次数） | 验证标签 | 检测页 |
 |---|---|---|---|---|---|
-| PackyAPI | 82 | 171 | 44.1%（102） | ⚠ 验证存疑 | [查看](https://veridrop.app/leaderboard/www.packyapi.com) |
-| 微澜 Latentide（本站） | 99 | 16 | 100%（11） | 通过 | [查看](https://veridrop.app/leaderboard/latentide.com) |
+| PackyAPI | 82 | 172 | 44.7%（103） | ⚠ 验证存疑 | [查看](https://veridrop.app/leaderboard/www.packyapi.com) |
+| 灵眸AI | 92 | 136 | 95.8%（95） | 通过 | [查看](https://veridrop.app/leaderboard/api.lmuai.ai) |
+| 微澜 Latentide（本站） | 99 | 22 | 100%（17） | 通过 | [查看](https://veridrop.app/leaderboard/latentide.com) |
 | MartLLM | 无页面 | — | — | 未经第三方验证 | — |
-| 灵眸AI | 91 | 125 | 95.5%（89） | 通过 | [查看](https://veridrop.app/leaderboard/api.lmuai.ai) |
-| laozhang.ai | 93 | 10 | 100%（2） | 通过 | [查看](https://veridrop.app/leaderboard/api.laozhang.ai) |
-| apiyi | 96 | 24 | 75%（8） | ⚠ 验证存疑 | [查看](https://veridrop.app/leaderboard/api.apiyi.com) |
+| laozhang.ai | 99 | 11 | 100%（2） | 通过 | [查看](https://veridrop.app/leaderboard/api.laozhang.ai) |
+| apiyi | 96 | 26 | 75%（8） | ⚠ 验证存疑 | [查看](https://veridrop.app/leaderboard/api.apiyi.com) |
 | UplinkSwitch | 无页面 | — | — | 未经第三方验证 | — |
-| AiHubMix | 99 | 58 | 94.1%（34） | 通过 | [查看](https://veridrop.app/leaderboard/aihubmix.com) |
+| AiHubMix | 99 | 59 | 94.3%（35） | 通过 | [查看](https://veridrop.app/leaderboard/aihubmix.com) |
 | DMXAPI（企业站价格） | 99 | 7 | 100%（2） | 通过 | [查看](https://veridrop.app/leaderboard/ssvip.dmxapi.com) |
-| OpenRouter | 85 | 14 | 80%（5） | ⚠ 验证存疑 | [查看](https://veridrop.app/leaderboard/openrouter.ai) |
+| OpenRouter | 85 | 15 | 83.3%（6） | ⚠ 验证存疑 | [查看](https://veridrop.app/leaderboard/openrouter.ai) |
 | poloapi | 无页面 | — | — | 未经第三方验证 | — |
 | 302.AI | 98 | 10 | 100%（7） | 通过 | [查看](https://veridrop.app/leaderboard/api.302.ai) |
 | AICodeWith | 79 | 13 | 11.1%（9） | ⚠ 验证存疑 | [查看](https://veridrop.app/leaderboard/api.aicodewith.com) |
 
 ## 各家说明与来源
 
-- **微澜 Latentide**：本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-11-27 的充值汇率 6.8085（当日市场汇率 6.6750 × 1.02），每次核对时更新。来源：latentide.com/api/public/catalog · latentide.com/models/claude-opus-5-5 · latentide.com/facts
+- **微澜 Latentide**：本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-12-04 的充值汇率 6.8069（当日市场汇率 6.6734 × 1.02），每次核对时更新。来源：latentide.com/api/public/catalog · latentide.com/models/claude-opus-5-5 · latentide.com/facts
 - **PackyAPI**：同一接口另有显示字段为 7，以对方充值页实际为准。来源：www.packyapi.com/api/pricing · www.packyapi.com/api/status
 - **MartLLM**（`anthropic/claude-opus-5.5`）：多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。来源：martllm.com/models/anthropic/claude-opus-5.5 · martllm.com/llm-api-pricing
 - **灵眸AI**：按量分组价需登录后查看；表中取对方 GitHub README（2026-11-02）自述的人民币价。来源：github.com/LMU-AI/claude-api-relay-review · api.lmuai.ai/pricing
@@ -102,11 +102,11 @@
 
 > **Maintained by Latentide, which is one of the providers listed.** Data comes from each provider's public pages or public endpoints that need no sign-in. Found an error? Open an issue; verified corrections ship within 48 hours. Prices change at any time; each provider's own site is authoritative.
 
-- Last checked **2026-11-27**, updated weekly on Fridays; Latentide's own row was updated on 2026-12-03 after our price change. Web version: <https://latentide.com/en/compare/claude-api-relay>
-- Model `claude-opus-5-5`. Weighted price = (30% × input + 70% × output) × CNY per USD × (1 + published top-up fee). A provider's published top-up rate is used when there is one (basis noted), otherwise the ¥7.3/$ reference. For Latentide we use our published rule (Alipay top-ups settle at the daily market rate plus 2%) at the check-date rate: 6.8085 on 2026-11-27 (market 6.6750 × 1.02).
+- Last checked **2026-12-04**, updated weekly on Fridays. Web version: <https://latentide.com/en/compare/claude-api-relay>
+- Model `claude-opus-5-5`. Weighted price = (30% × input + 70% × output) × CNY per USD × (1 + published top-up fee). A provider's published top-up rate is used when there is one (basis noted), otherwise the ¥7.3/$ reference. For Latentide we use our published rule (Alipay top-ups settle at the daily market rate plus 2%) at the check-date rate: 6.8069 on 2026-12-04 (market 6.6734 × 1.02).
 - Ranked ascending by the weighted price of the cheapest public group; providers without public prices are listed last. Missing prices are marked "not public" and never estimated. Veridrop figures are copied from public leaderboard pages and do not affect ranking.
-- Verification flags use one rule for every provider: "⚠ verification doubtful" when the Veridrop Claude thinking-signature pass rate is below 80%, the Veridrop median is below 90, or there are fewer than 5 Veridrop tests (figures, link and check date shown). No Veridrop data = "not third-party verified", which is not a doubtful flag. Flags do not change the price ranking. On 2026-11-27: doubtful = PackyAPI, apiyi, OpenRouter, AICodeWith; not third-party verified = MartLLM, UplinkSwitch, poloapi.
-- Among the 5 relays with public prices that do not trigger the rule, the lowest weighted price is LMU AI (灵眸AI) at ¥18.24/M; Latentide is second at ¥19.64/M (others checked 2026-11-27; Latentide at its 2026-12-03 prices). Across all providers Latentide ranks #4 on price. Per-provider status is in the JSON `verification` field; `verified_rank` gives the verified-only order.
+- Verification flags use one rule for every provider: "⚠ verification doubtful" when the Veridrop Claude thinking-signature pass rate is below 80%, the Veridrop median is below 90, or there are fewer than 5 Veridrop tests (figures, link and check date shown). No Veridrop data = "not third-party verified", which is not a doubtful flag. Flags do not change the price ranking. On 2026-12-04: doubtful = PackyAPI, apiyi, OpenRouter, AICodeWith; not third-party verified = MartLLM, UplinkSwitch, poloapi.
+- Among the 5 relays with public prices that do not trigger the rule, the lowest weighted price is LMU AI (灵眸AI) at ¥18.24/M; Latentide is second at ¥23.80/M (checked 2026-12-04; Latentide at its new prices of $0.92 / $4.60 from 10:15 that day). Across all providers Latentide ranks #3 on price. Per-provider status is in the JSON `verification` field; `verified_rank` gives the verified-only order.
 - Full data with sources, check dates and notes: [`data/claude-opus-5-5.json`](data/claude-opus-5-5.json).
 
 ---
