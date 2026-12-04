@@ -155,62 +155,6 @@
     },
     {
       "rank": 3,
-      "id": "latentide",
-      "name": {
-        "zh": "微澜 Latentide（本站）",
-        "en": "Latentide (this site)"
-      },
-      "site": "https://latentide.com",
-      "model_id": "claude-opus-5-5",
-      "cheapest": {
-        "group": {
-          "zh": "唯一分组",
-          "en": "single group"
-        },
-        "input": 0.92,
-        "output": 4.6,
-        "cache_read": 0.046,
-        "cache_write_5m": 1.15,
-        "cache_write_1h": 1.84
-      },
-      "default": null,
-      "billing": "usd",
-      "rate": {
-        "cny_per_usd": 6.8069,
-        "basis": "self_live",
-        "source": "https://latentide.com/facts",
-        "market_cny_per_usd": 6.6734,
-        "markup_percent": 2,
-        "rate_date": "2026-12-04"
-      },
-      "topup_fee": 0,
-      "note": {
-        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-12-04 的充值汇率 6.8069（当日市场汇率 6.6734 × 1.02），每次核对时更新。",
-        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. The table uses the 2026-12-04 top-up rate of 6.8069 (market rate 6.6734 × 1.02) and is updated at each check."
-      },
-      "price_sources": [
-        "https://latentide.com/api/public/catalog",
-        "https://latentide.com/models/claude-opus-5-5",
-        "https://latentide.com/facts"
-      ],
-      "checked": "2026-12-04",
-      "veridrop": {
-        "url": "https://veridrop.app/leaderboard/latentide.com",
-        "median": 99,
-        "tests": 22,
-        "signature_pass_rate": 100,
-        "signature_tests": 17
-      },
-      "verification": {
-        "status": "passed",
-        "reasons": []
-      },
-      "weighted_cny": 23.8,
-      "default_weighted_cny": null,
-      "verified_rank": 2
-    },
-    {
-      "rank": 4,
       "id": "martllm",
       "name": {
         "zh": "MartLLM",
@@ -253,6 +197,62 @@
       },
       "weighted_cny": 27.62,
       "default_weighted_cny": null
+    },
+    {
+      "rank": 4,
+      "id": "latentide",
+      "name": {
+        "zh": "微澜 Latentide（本站）",
+        "en": "Latentide (this site)"
+      },
+      "site": "https://latentide.com",
+      "model_id": "claude-opus-5-5",
+      "cheapest": {
+        "group": {
+          "zh": "唯一分组",
+          "en": "single group"
+        },
+        "input": 1.61,
+        "output": 8.05,
+        "cache_read": 0.0805,
+        "cache_write_5m": 2.0125,
+        "cache_write_1h": 3.22
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 6.8069,
+        "basis": "self_live",
+        "source": "https://latentide.com/facts",
+        "market_cny_per_usd": 6.6734,
+        "markup_percent": 2,
+        "rate_date": "2026-12-04"
+      },
+      "topup_fee": 0,
+      "note": {
+        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-12-04 的充值汇率 6.8069（当日市场汇率 6.6734 × 1.02），每次核对时更新。",
+        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. The table uses the 2026-12-04 top-up rate of 6.8069 (market rate 6.6734 × 1.02) and is updated at each check."
+      },
+      "price_sources": [
+        "https://latentide.com/api/public/catalog",
+        "https://latentide.com/models/claude-opus-5-5",
+        "https://latentide.com/facts"
+      ],
+      "checked": "2026-12-04",
+      "veridrop": {
+        "url": "https://veridrop.app/leaderboard/latentide.com",
+        "median": 99,
+        "tests": 22,
+        "signature_pass_rate": 100,
+        "signature_tests": 17
+      },
+      "verification": {
+        "status": "passed",
+        "reasons": []
+      },
+      "weighted_cny": 41.64,
+      "default_weighted_cny": null,
+      "verified_rank": 2
     },
     {
       "rank": 5,
