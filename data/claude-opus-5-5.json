@@ -212,11 +212,11 @@
           "zh": "唯一分组",
           "en": "single group"
         },
-        "input": 1.61,
-        "output": 8.05,
-        "cache_read": 0.0805,
-        "cache_write_5m": 2.0125,
-        "cache_write_1h": 3.22
+        "input": 1.2,
+        "output": 6,
+        "cache_read": 0.06,
+        "cache_write_5m": 1.5,
+        "cache_write_1h": 2.4
       },
       "default": null,
       "billing": "usd",
@@ -238,7 +238,7 @@
         "https://latentide.com/models/claude-opus-5-5",
         "https://latentide.com/facts"
       ],
-      "checked": "2026-12-04",
+      "checked": "2026-12-07",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/latentide.com",
         "median": 99,
@@ -250,7 +250,7 @@
         "status": "passed",
         "reasons": []
       },
-      "weighted_cny": 41.64,
+      "weighted_cny": 31.04,
       "default_weighted_cny": null,
       "verified_rank": 2
     },
