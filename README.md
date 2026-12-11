@@ -78,7 +78,7 @@
 
 - **微澜 Latentide**：本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-12-11 的充值汇率 6.8193（当日市场汇率 6.6856 × 1.02），每次核对时更新。来源：latentide.com/api/public/catalog · latentide.com/models/claude-opus-5-5 · latentide.com/facts
 - **PackyAPI**：同一接口另有显示字段为 7，以对方充值页实际为准。来源：www.packyapi.com/api/pricing · www.packyapi.com/api/status
-- **MartLLM**（`anthropic/claude-opus-5.5`）：多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。来源：martllm.com/models/anthropic/claude-opus-5.5 · martllm.com/llm-api-pricing
+- **MartLLM**（`anthropic/claude-opus-5.5`）：多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。表内口径是型号页最低卖家 $1.0942 / $5.471；其价格索引页同日（2026-12-11）显示近 7 天买家实付 $0.8245 / $4.12，口径不同、未计入排名，若按该价加权约 24.1 ¥/M。来源：martllm.com/models/anthropic/claude-opus-5.5 · martllm.com/llm-api-pricing
 - **灵眸AI**：按量分组价需登录后查看；表中取对方 GitHub README（2026-11-02）自述的人民币价。来源：github.com/LMU-AI/claude-api-relay-review · api.lmuai.ai/pricing
 - **laozhang.ai**：来源：api.laozhang.ai/api/pricing · api.laozhang.ai/api/status · docs.laozhang.ai/en/models
 - **apiyi**：来源：api.apiyi.com/api/pricing · api.apiyi.com/api/status
