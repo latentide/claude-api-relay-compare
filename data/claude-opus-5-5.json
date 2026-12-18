@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-11",
+  "checked": "2026-12-18",
   "model": "claude-opus-5-5",
   "maintainer": "Latentide（微澜）",
   "conflict_of_interest": "This table is maintained by Latentide, which is one of the providers listed.",
@@ -23,7 +23,7 @@
     "ranking": "Ascending by weighted CNY of the cheapest public group; providers without public prices are listed last. Veridrop data does not affect ranking.",
     "verification": {
       "source": "https://veridrop.app",
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "doubtful_if": {
         "signature_pass_rate_below": 80,
         "median_below": 90,
@@ -69,8 +69,8 @@
       },
       "topup_fee": 0,
       "note": {
-        "zh": "同一接口另有显示字段为 7，以对方充值页实际为准。",
-        "en": "The same endpoint also has display fields set to 7; the provider’s top-up page is authoritative."
+        "zh": "同一接口另有显示字段为 7，以对方充值页实际为准。2026-12-18 复核时对方站点连接被重置、无法取得价格接口，价格沿用 2026-12-11 核对值；Veridrop 数据已于 2026-12-18 复核。",
+        "en": "The same endpoint also has display fields set to 7; the provider’s top-up page is authoritative. On 2026-12-18 the provider’s site reset our connection and the price endpoint could not be read, so prices are carried over from the 2026-12-11 check; Veridrop data was re-checked on 2026-12-18."
       },
       "price_sources": [
         "https://www.packyapi.com/api/pricing",
@@ -131,8 +131,8 @@
       },
       "topup_fee": 0,
       "note": {
-        "zh": "按量分组价需登录后查看；表中取对方 GitHub README（2026-11-02）自述的人民币价。",
-        "en": "Per-group prices require sign-in; figures are the CNY prices the provider states in its GitHub README (2026-11-02)."
+        "zh": "按量分组价需登录后查看；表中取对方 GitHub README（2026-11-02）自述的人民币价。2026-12-18 复核时价格页仍需登录，价格沿用 2026-12-11 核对值；Veridrop 数据已于 2026-12-18 复核。",
+        "en": "Per-group prices require sign-in; figures are the CNY prices the provider states in its GitHub README (2026-11-02). On 2026-12-18 the pricing page still required sign-in, so prices are carried over from the 2026-12-11 check; Veridrop data was re-checked on 2026-12-18."
       },
       "price_sources": [
         "https://github.com/LMU-AI/claude-api-relay-review",
@@ -141,10 +141,10 @@
       "checked": "2026-12-11",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.lmuai.ai",
-        "median": 92,
-        "tests": 139,
-        "signature_pass_rate": 95.9,
-        "signature_tests": 98
+        "median": 93,
+        "tests": 147,
+        "signature_pass_rate": 96.2,
+        "signature_tests": 104
       },
       "verification": {
         "status": "passed",
@@ -156,6 +156,52 @@
     },
     {
       "rank": 3,
+      "id": "martllm",
+      "name": {
+        "zh": "MartLLM",
+        "en": "MartLLM"
+      },
+      "site": "https://martllm.com",
+      "model_id": "anthropic/claude-opus-5.5",
+      "cheapest": {
+        "group": {
+          "zh": "核对时最低卖家",
+          "en": "cheapest seller at check time"
+        },
+        "input": 0.9595,
+        "output": 4.7975,
+        "cache_read": 0.048,
+        "cache_write_5m": null,
+        "cache_write_1h": null
+      },
+      "default": null,
+      "billing": "usd",
+      "rate": {
+        "cny_per_usd": 7.3,
+        "basis": "reference",
+        "source": null
+      },
+      "topup_fee": 0.055,
+      "note": {
+        "zh": "多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。表内口径是型号页最低卖家 $0.9595 / $4.7975；同一页（2026-12-18）显示近 7 天买家实付均价 $2.2293 / $11.1466（区间 $0.8412–$2.7116 / $4.2058–$13.5579），口径不同、未计入排名，若按均价加权约 ¥65.2/M。",
+        "en": "Multi-seller marketplace; price is the cheapest offer at check time and changes often. Card top-ups cost 5.5% + $0.50; only the 5.5% is included. The table uses the model-page cheapest offer of $0.9595 / $4.7975; the same page (2026-12-18) shows buyers paid an average of $2.2293 / $11.1466 over the last 7 days (range $0.8412–$2.7116 / $4.2058–$13.5579). That basis differs, is not used for ranking, and would weight to about ¥65.2/M."
+      },
+      "price_sources": [
+        "https://martllm.com/models/anthropic/claude-opus-5.5",
+        "https://martllm.com/llm-api-pricing"
+      ],
+      "checked": "2026-12-18",
+      "veridrop": null,
+      "verification": {
+        "status": "unverified",
+        "reasons": []
+      },
+      "weighted_cny": 28.08,
+      "default_weighted_cny": null,
+      "verified_rank": null
+    },
+    {
+      "rank": 4,
       "id": "latentide",
       "self": true,
       "name": {
@@ -169,33 +215,33 @@
           "zh": "唯一分组",
           "en": "single group"
         },
-        "input": 0.8,
-        "output": 4,
-        "cache_read": 0.04,
-        "cache_write_5m": 1,
-        "cache_write_1h": 1.6
+        "input": 1.15,
+        "output": 5.75,
+        "cache_read": 0.059,
+        "cache_write_5m": 1.44,
+        "cache_write_1h": 2.3
       },
       "default": null,
       "billing": "usd",
       "rate": {
-        "cny_per_usd": 6.8193,
+        "cny_per_usd": 6.8415,
         "basis": "self_live",
         "source": "https://latentide.com/facts",
-        "market_cny_per_usd": 6.6856,
+        "market_cny_per_usd": 6.7074,
         "markup_percent": 2,
-        "rate_date": "2026-12-11"
+        "rate_date": "2026-12-16"
       },
       "topup_fee": 0,
       "note": {
-        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。表中取 2026-12-11 的充值汇率 6.8193（当日市场汇率 6.6856 × 1.02），每次核对时更新。",
-        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. The table uses the 2026-12-11 top-up rate of 6.8193 (market rate 6.6856 × 1.02) and is updated at each check."
+        "zh": "本站公开口径：支付宝充值按当日市场汇率上浮 2% 结算，下单时锁定。2026-12-17、12-18 没有支付宝充值订单，表中取最近一个有订单日 2026-12-16 的充值汇率 6.8415（市场汇率 6.7074 × 1.02），每次核对时更新。",
+        "en": "Our published rule: Alipay top-ups settle at the daily market rate plus 2%, locked when the order is placed. There were no Alipay top-up orders on 2026-12-17 or 12-18, so the table uses the rate of the most recent day with orders, 2026-12-16: 6.8415 (market rate 6.7074 × 1.02); it is updated at each check."
       },
       "price_sources": [
         "https://latentide.com/api/public/catalog",
         "https://latentide.com/models/claude-opus-5-5",
         "https://latentide.com/facts"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/latentide.com",
         "median": 99,
@@ -207,55 +253,9 @@
         "status": "passed",
         "reasons": []
       },
-      "weighted_cny": 20.73,
+      "weighted_cny": 29.9,
       "default_weighted_cny": null,
       "verified_rank": 2
-    },
-    {
-      "rank": 4,
-      "id": "martllm",
-      "name": {
-        "zh": "MartLLM",
-        "en": "MartLLM"
-      },
-      "site": "https://martllm.com",
-      "model_id": "anthropic/claude-opus-5.5",
-      "cheapest": {
-        "group": {
-          "zh": "核对时最低卖家",
-          "en": "cheapest seller at check time"
-        },
-        "input": 1.0942,
-        "output": 5.471,
-        "cache_read": 0.0547,
-        "cache_write_5m": null,
-        "cache_write_1h": null
-      },
-      "default": null,
-      "billing": "usd",
-      "rate": {
-        "cny_per_usd": 7.3,
-        "basis": "reference",
-        "source": null
-      },
-      "topup_fee": 0.055,
-      "note": {
-        "zh": "多卖家市场，取核对时最低价，随时变动。刷卡充值另收 5.5% + $0.50，表中只计入 5.5%。表内口径是型号页最低卖家 $1.0942 / $5.471；其价格索引页同日（2026-12-11）显示近 7 天买家实付 $0.8245 / $4.12，口径不同、未计入排名，若按该价加权约 24.1 ¥/M。",
-        "en": "Multi-seller marketplace; price is the cheapest offer at check time and changes often. Card top-ups cost 5.5% + $0.50; only the 5.5% is included. The table uses the model-page cheapest offer of $1.0942 / $5.471; the provider’s pricing index page showed recent 7-day buyer-paid prices of $0.8245 / $4.12 on the same day (2026-12-11). That basis differs, is not used for ranking, and would weight to about ¥24.1/M."
-      },
-      "price_sources": [
-        "https://martllm.com/models/anthropic/claude-opus-5.5",
-        "https://martllm.com/llm-api-pricing"
-      ],
-      "checked": "2026-12-11",
-      "veridrop": null,
-      "verification": {
-        "status": "unverified",
-        "reasons": []
-      },
-      "weighted_cny": 32.02,
-      "default_weighted_cny": null,
-      "verified_rank": null
     },
     {
       "rank": 5,
@@ -298,23 +298,21 @@
         "https://api.laozhang.ai/api/status",
         "https://docs.laozhang.ai/en/models"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.laozhang.ai",
-        "median": 94,
-        "tests": 13,
-        "signature_pass_rate": 75,
-        "signature_tests": 4
+        "median": 95,
+        "tests": 14,
+        "signature_pass_rate": 80,
+        "signature_tests": 5
       },
       "verification": {
-        "status": "doubtful",
-        "reasons": [
-          "signature_pass_rate"
-        ]
+        "status": "passed",
+        "reasons": []
       },
       "weighted_cny": 53.2,
       "default_weighted_cny": 106.4,
-      "verified_rank": null
+      "verified_rank": 3
     },
     {
       "rank": 6,
@@ -356,11 +354,11 @@
         "https://api.apiyi.com/api/pricing",
         "https://api.apiyi.com/api/status"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.apiyi.com",
         "median": 96,
-        "tests": 34,
+        "tests": 37,
         "signature_pass_rate": 80,
         "signature_tests": 10
       },
@@ -370,7 +368,7 @@
       },
       "weighted_cny": 53.2,
       "default_weighted_cny": 106.4,
-      "verified_rank": 3
+      "verified_rank": 4
     },
     {
       "rank": 7,
@@ -405,7 +403,7 @@
         "https://uplinkswitch.ai/models/claude-opus-5-5",
         "https://uplinkswitch.ai/pricing"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": null,
       "verification": {
         "status": "unverified",
@@ -448,13 +446,13 @@
         "https://aihubmix.com/api/v1/models",
         "https://aihubmix.com/call/mdl_info"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/aihubmix.com",
         "median": 99,
-        "tests": 60,
-        "signature_pass_rate": 94.3,
-        "signature_tests": 35
+        "tests": 64,
+        "signature_pass_rate": 94.6,
+        "signature_tests": 37
       },
       "verification": {
         "status": "passed",
@@ -462,7 +460,7 @@
       },
       "weighted_cny": 110.96,
       "default_weighted_cny": null,
-      "verified_rank": 4
+      "verified_rank": 5
     },
     {
       "rank": 9,
@@ -500,7 +498,7 @@
         "https://ssvip.dmxapi.com/api/pricing",
         "https://ssvip.dmxapi.com/api/status"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/ssvip.dmxapi.com",
         "median": 99,
@@ -514,7 +512,7 @@
       },
       "weighted_cny": 110.96,
       "default_weighted_cny": null,
-      "verified_rank": 5
+      "verified_rank": 6
     },
     {
       "rank": 10,
@@ -552,7 +550,7 @@
         "https://openrouter.ai/api/v1/models",
         "https://openrouter.ai/docs/faq"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/openrouter.ai",
         "median": 85,
@@ -591,7 +589,7 @@
       "price_sources": [
         "https://poloapi.com/models"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": null,
       "verification": {
         "status": "unverified",
@@ -616,13 +614,13 @@
       "rate": null,
       "topup_fee": 0,
       "note": {
-        "zh": "价格页需要浏览器脚本渲染，价格接口需要 Key，未取得公开价格。",
-        "en": "The pricing page needs JavaScript and the pricing API needs a key; no public price obtained."
+        "zh": "价格页需要浏览器脚本渲染，价格接口需要 Key。2026-12-18 价格页可看到 claude-opus-5（$5 / $25）等，未列出 Opus 5.5，未取得公开价格。",
+        "en": "The pricing page needs JavaScript and the pricing API needs a key. On 2026-12-18 the page listed claude-opus-5 ($5 / $25) and others but not Opus 5.5; no public price obtained."
       },
       "price_sources": [
         "https://302.ai/pricing/"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.302.ai",
         "median": 98,
@@ -659,7 +657,7 @@
       "price_sources": [
         "https://api.aicodewith.com/api/pricing"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-18",
       "veridrop": {
         "url": "https://veridrop.app/leaderboard/api.aicodewith.com",
         "median": 79,
