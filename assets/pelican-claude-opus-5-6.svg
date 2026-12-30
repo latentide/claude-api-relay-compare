@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A pelican riding a bicycle">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6f5"/>
+      <stop offset="1" stop-color="#fdf3dc"/>
+    </linearGradient>
+    <linearGradient id="bill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc04d"/>
+      <stop offset="1" stop-color="#f58a3c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sky)"/>
+  <circle cx="62" cy="56" r="24" fill="#ffd766"/>
+  <g fill="#fff" opacity=".9">
+    <path d="M98 88a12 12 0 0 1 4-23 18 18 0 0 1 34-3 14 14 0 0 1 10 26z"/>
+    <path d="M318 52a9 9 0 0 1 3-17 14 14 0 0 1 26-2 10 10 0 0 1 8 19z"/>
+  </g>
+  <path d="M0 208q50-22 105-6t110-4 100 2 85-8v108H0z" fill="#8fd0cf"/>
+  <path d="M0 258q200-10 400 0v42H0z" fill="#f0d49a"/>
+  <path d="M0 264q200-10 400 0" fill="none" stroke="#d9b672" stroke-width="3"/>
+  <ellipse cx="200" cy="263" rx="130" ry="5" fill="#b8934f" opacity=".35"/>
+
+  <!-- wheels -->
+  <g fill="none">
+    <g stroke="#8b98a5" stroke-width="1.3">
+      <path d="M120 180v80M80 220h80M91.700 191.700l56.600 56.600M148.300 191.700l-56.600 56.600"/>
+      <path d="M280 180v80M240 220h80M251.700 191.700l56.600 56.600M308.300 191.700l-56.600 56.600"/>
+    </g>
+    <g stroke="#2d3a4a" stroke-width="5">
+      <circle cx="120" cy="220" r="40"/>
+      <circle cx="280" cy="220" r="40"/>
+    </g>
+  </g>
+
+  <!-- far leg -->
+  <g fill="none" stroke="#d9742c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M182 164L207 184L186 205"/>
+    <path d="M184 206h15"/>
+  </g>
+  <path d="M195 222L188 208M181 208h15" stroke="#2d3a4a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- frame -->
+  <g fill="none" stroke="#e2463f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 220L163 174L195 222ZM163 174H257L195 222"/>
+    <path d="M252 153L262 188L280 220"/>
+    <path d="M163 174L158 160"/>
+  </g>
+  <path d="M252 153L249 143H267q9 1 7 10" fill="none" stroke="#2d3a4a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137 156q20-5 41 0 1 7-12 8-23 2-29-8z" fill="#2d3a4a"/>
+  <path d="M120 215L195 212M120 225L195 232" stroke="#2d3a4a" stroke-width="2"/>
+  <circle cx="120" cy="220" r="5" fill="#2d3a4a"/>
+  <circle cx="280" cy="220" r="5" fill="#2d3a4a"/>
+  <circle cx="195" cy="222" r="10" fill="#ffd766" stroke="#2d3a4a" stroke-width="3"/>
+
+  <!-- pelican -->
+  <g stroke="#34465a" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M126 134L92 126L101 138L89 145L128 151z" fill="#dfe8ee"/>
+    <path d="M119 142C121 112 153 97 181 104C201 108 207 97 202 80C195 53 212 37 232 39C253 41 260 60 249 75C239 89 236 99 234 115C230 147 199 164 165 162C139 161 119 156 119 142Z" fill="#fff"/>
+    <path d="M212 45q-13-10-20-5 5 3 7 9-8-1-11 4 9 0 15 5" fill="#fff"/>
+    <path d="M246 67C256 111 291 111 330 78Z" fill="url(#bill)"/>
+    <path d="M247 56Q286 61 333 76Q336 81 328 81Q285 74 246 68Z" fill="#ffd27a"/>
+    <path d="M144 122C165 107 195 113 212 128Q229 141 251 141Q250 151 235 151C205 157 160 154 144 122Z" fill="#dfe8ee"/>
+    <path d="M165 131q13 11 30 10M181 125q12 10 28 10" fill="none"/>
+  </g>
+  <circle cx="235" cy="57" r="4.500" fill="#25313f"/>
+  <circle cx="236.500" cy="55.500" r="1.500" fill="#fff"/>
+  <circle cx="232" cy="70" r="5" fill="#ffb3a7" opacity=".7"/>
+
+  <!-- scarf -->
+  <path d="M204 94Q221 104 239 94L236 106Q218 114 203 105Z" fill="#2f8fb3"/>
+  <path d="M206 99Q188 88 173 96Q164 100 156 94L159 107Q170 112 180 106Q193 101 205 107Z" fill="#3ba7cf"/>
+
+  <!-- near leg -->
+  <g fill="none" stroke="#f58a3c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M178 160L216 194L202 235"/>
+    <path d="M201 236h18"/>
+  </g>
+  <path d="M195 222L203 240M195 241h20" stroke="#2d3a4a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- motion lines -->
+  <path d="M34 178h32M22 200h42M38 222h26" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>

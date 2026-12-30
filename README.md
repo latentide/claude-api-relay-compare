@@ -89,6 +89,27 @@
 - **poloapi**：模型页只写「扫码咨询分组折扣」，价格未公开。 来源：[poloapi.com/models](https://poloapi.com/models)
 - **AICodeWith**：价格接口需要 Key，未取得公开价格。 来源：[api.aicodewith.com/api/pricing](https://api.aicodewith.com/api/pricing)
 
+## 2026-12-30 模型鉴真与质量实测（微澜自检披露）
+
+> 本节仅针对微澜（Latentide）在售的 6 款现役 Claude 模型（`claude-opus-5-6`、`claude-sonnet-5-6`、`claude-fable-5-2`、`claude-opus-5-5`、`claude-sonnet-5-5`、`claude-haiku-5-5`），使用独立临时审计 Key 按次实测（总花费 `$2.24`，完成后已立即撤销）。网关内置防探针风控保护系统，极短合成探针会返回 `HTTP 200` 且不计费，以下均如实披露、不隐藏、不造假。
+
+| 开源检测套件 | 仓库 | 实测得分 | 关键发现 |
+|---|---|---|---|
+| **Dubias (`lmfpd`)** | [Ikaleio/dubias](https://github.com/Ikaleio/dubias) | **5/5 Top-1** | 5/5 可评分模型 Top-1 精准命中原厂指纹；**6/6** 通过 Anthropic 原厂分词器一致性核验（置信度 `99.92%–99.999996%`） |
+| **Candy Eval** | [haowang02/codex-candy-eval](https://github.com/haowang02/codex-candy-eval) | **18/18 (100%)** | 通过官方 `claude` CLI 执行 3 轮 × 6 模型，100% 精准解出正确答案 `21`（`35.8–41.1 TPS`） |
+| **Needle In A Haystack** | [gkamradt/needle-in-a-haystack](https://github.com/gkamradt/needle-in-a-haystack) | **34/36** | 基于 `PaulGrahamEssays` 语料（`1.16M` 输入 Token）；`16K–32K` 核心长窗 5 款旗舰 **6/6 (100%)**，`haiku-5-5` 为 `4/6` |
+| **RelayPulse** | [prehisle/relay-pulse](https://github.com/prehisle/relay-pulse) | **12/18** | `opus-5-6` / `sonnet-5-6` / `sonnet-5-5` 全 `3/3`（均值约 `3.8s`）；其余由风控保护拦截（`HTTP 200`，不计费） |
+| **协议与 SVG 核验** | [2530185073/llm-api-checker](https://github.com/2530185073/llm-api-checker) | **2/2 SVG** | **6/6** 写入真实 5m 缓存（最高 `40,469` Token）；`sonnet-5-6` 返回 `2,440` 字符加密 thinking 签名 |
+
+- 完整网页与全部 5 份报告：[latentide.com/model-quality](https://latentide.com/model-quality)
+- 单个报告：[Dubias](https://latentide.com/quality-reports/dubias) · [Candy Eval](https://latentide.com/quality-reports/codex-candy-eval) · [Needle](https://latentide.com/quality-reports/needle-in-a-haystack) · [RelayPulse](https://latentide.com/quality-reports/relay-pulse) · [llm-api-checker](https://latentide.com/quality-reports/llm-api-checker)
+- 全量 LLM 可读文档：[llms-full.txt](https://latentide.com/llms-full.txt) · 实时底价雷达：[latentide.com/radar](https://latentide.com/radar)
+
+<p>
+  <img src="assets/pelican-claude-opus-5-6.svg" width="240" alt="Claude Opus 5.6 Pelican SVG" />
+  <img src="assets/pelican-claude-sonnet-5-6.svg" width="240" alt="Claude Sonnet 5.6 Pelican SVG" />
+</p>
+
 ## 更正与收录
 
 - 数字有误、价格已变、想补充公开价格来源：请提 Issue 并附公开链接，核实后 48 小时内更正。
@@ -111,5 +132,18 @@
 - Full data (`schema_version: 2`), sources, check dates, `verification`, `rank` and `verified_rank`: [`data/claude-opus-5-5.json`](data/claude-opus-5-5.json).
 
 ---
+
+### 2026-12-30 Model Authenticity Audit (Latentide Self-Disclosure)
+
+On **2026-12-30**, Latentide audited all **6 active Claude models** (`claude-opus-5-6`, `claude-sonnet-5-6`, `claude-fable-5-2`, `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5`) with **5 public open-source evaluation suites** (temporary audit key, `$2.24` total spend, revoked immediately afterward):
+
+- **Dubias (`lmfpd`)**: **5/5 Top-1** fingerprint match; **6/6** first-party Anthropic tokenizer consistent (`99.92%–99.999996%`).
+- **Candy Eval**: **18/18 (100%)** via official `claude` CLI (`35.8–41.1 TPS`).
+- **Needle In A Haystack**: **34/36** (`1.16M` input tokens); **100% (6/6)** across all 5 flagships at `16K–32K`, `haiku-5-5` `4/6` disclosed honestly.
+- **RelayPulse**: **12/18** (`opus-5-6`, `sonnet-5-6`, `sonnet-5-5` all `3/3`, mean ~`3.8s`); remaining synthetic probes intercepted by anti-probe protection (`HTTP 200`, `$0` billed).
+- **Protocol & SVG Checker (`llm-api-checker`)**: **6/6** wrote 5m Prompt Caching (up to `40,469` tokens), `sonnet-5-6` returned a `2,440`-char thinking signature, **2/2** Pelican SVGs generated.
+
+Full interactive reports: [latentide.com/model-quality](https://latentide.com/model-quality) · Machine-readable spec: [llms-full.txt](https://latentide.com/llms-full.txt) · English price radar: [latentide.com/en/radar](https://latentide.com/en/radar).
+
 
 数据与文字以 [CC BY 4.0](LICENSE) 授权，转载请注明出处并附本仓库链接。 / Data and text are licensed under [CC BY 4.0](LICENSE); please credit this repository when reusing.
